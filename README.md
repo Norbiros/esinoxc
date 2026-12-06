@@ -2,8 +2,9 @@
 
 **esinoxc** (/ɛsɪnˈɒksi/) stands for [**ES**Lint](https://eslint.org) **in** [**Oxc**](https://oxc.rs)lint.
 
-> [!IMPORTANT]
-> esinoxc isn't ready for real projects yet. Linting and fixing `<template>` needs an oxlint change that isn't merged, so until [#5](https://github.com/Norbiros/esinoxc/issues/5) is resolved I don't recommend using it outside of experiments.
+> [!NOTE]
+> This project is discontinued. The required oxlint changes ([oxc-project/oxc#28720](https://github.com/oxc-project/oxc/pull/28720)) won't be merged upstream.
+> Instead of maintaining a separate project, I'll try to help with Vue support in Oxc directly. To follow my progress and see how close the Vue ecosystem is to running on Oxc, see [nustack#19](https://github.com/Zerya-Dev/nustack/issues/19).
 
 ## Why esinoxc?
 
