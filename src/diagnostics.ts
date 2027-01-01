@@ -1,7 +1,7 @@
 import type { Diagnostic, FixFn, LineColumn, Range } from '@oxlint/plugins'
 import type { Linter, Rule } from 'eslint'
 
-// FIXME: `actualRange` comes from oxc#20501, which oxlint has not merged yet (#5).
+// `actualRange` exists only in `@esinoxc/oxlint`; stock oxlint gets `toSectionDiagnostic` instead.
 export type ActualRangeDiagnostic = Diagnostic & { actualRange: Range }
 
 // The part of the file oxlint is linting, a `<script>` block or the whole file, located in the full text.
