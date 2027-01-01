@@ -43,6 +43,10 @@ function fence(output: string): string {
 }
 
 function sortByFile(output: string): string {
+  // The leading blank line belongs to the output, not to the file that happens to come first.
+  const start = output.search(/[^\n]/)
+  if (start > 0) return output.slice(0, start) + sortByFile(output.slice(start))
+
   const blocks = output.split('\n\n')
   const sorted = blocks
     .filter((block) => blockFile(block) !== undefined)
