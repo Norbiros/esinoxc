@@ -40,7 +40,7 @@ test('fixture: basic/no-foo.js outside the cwd', async () => {
   await expect(outside).toMatchFileSnapshot(join(dir, 'output/no-foo.outside-cwd.md'))
 })
 
-// Stock oxlint can only report and fix inside the `<script>` section it is linting (#5).
+// Stock oxlint can only report and fix inside the `<script>` section it is linting.
 test('fixture: eslint-plugin-vue/template-first.vue on stock oxlint', async () => {
   const group = 'eslint-plugin-vue'
   const input = 'input/template-first.vue'

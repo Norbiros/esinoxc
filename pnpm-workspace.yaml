@@ -4,29 +4,32 @@ packages:
 catalogs:
   toolchain:
     '@types/node': ^22.9.4
-    # 1.89.0 plus oxc#20501, actualText and fixes, built in Norbiros/oxc
-    oxlint: https://github.com/Norbiros/oxc/releases/download/esinox-poc-3/oxlint-1.89.0-esinox-poc.tgz
-    oxlint-stock: npm:oxlint@1.88.0
+    oxlint: npm:@esinoxc/oxlint@1.99.0
+    oxlint-stock: npm:oxlint@1.99.0
     # typescript-eslint does not support TypeScript 7 yet (typescript-eslint#10940).
     typescript: 6.0.3
     # Keep Vite Plus and its core on the same version.
-    vite: npm:@voidzero-dev/vite-plus-core@1.4.0
-    vite-plus: 1.4.0
+    vite: npm:@voidzero-dev/vite-plus-core@8.4.5000
+    vite-plus: 1.12.0
   publish:
     '@arethetypeswrong/core': 0.18.5
-    pkg-pr-new: 0.0.91
+    pkg-pr-new: 0.0.96
     publint: 0.3.25
   runtime:
-    '@oxlint/plugins': ^1.87.0
-    eslint: ^10.12.0
+    '@oxlint/plugins': ^1.99.0
+    eslint: ^10.17.0
   examples:
-    '@typescript-eslint/parser': ^8.71.2
-    eslint-plugin-svelte: ^3.23.1
-    eslint-plugin-vue: ^10.11.1
-    svelte: ^5.57.2
+    '@typescript-eslint/parser': ^8.79.0
+    eslint-plugin-svelte: ^3.24.1
+    eslint-plugin-vue: ^10.14.0
+    svelte: ^5.61.1
     # typescript-eslint does not support TypeScript 7 yet.
     typescript: ~6.0.3
   inlined: {}
+minimumReleaseAgeExclude:
+  - pkg-pr-new@0.0.96
+  # Our own fork, used right after each release.
+  - '@esinoxc/*'
 overrides:
   vite@*: 'catalog:toolchain'
 peerDependencyRules:

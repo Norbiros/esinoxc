@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 
 export const ROOT = fileURLToPath(new URL('..', import.meta.url)).replace(/\/$/, '')
 
-// `oxlint-stock` is upstream oxlint, without the Norbiros/oxc changes esinoxc needs (#5).
+// `oxlint-stock` is upstream oxlint, without the `@esinoxc/oxlint` patch.
 export type OxlintBuild = 'oxlint' | 'oxlint-stock'
 
 export function runOxlint(cwd: string, args: string[] = [], build: OxlintBuild = 'oxlint'): string {

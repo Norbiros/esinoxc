@@ -204,7 +204,7 @@ function eslintCwd(cwd: string, filename: string): string {
   return path.startsWith(`..${sep}`) || isAbsolute(path) ? dirname(filename) : cwd
 }
 
-// `actualText` and `actualRange` both come from the Norbiros/oxc build, so without `actualText`
+// `actualText` and `actualRange` both come from `@esinoxc/oxlint`, so without `actualText`
 // diagnostics have to be placed within the section.
 function stockSection(context: Context, start: number): Section | undefined {
   const { sourceCode } = context
@@ -217,7 +217,7 @@ function stockSection(context: Context, start: number): Section | undefined {
   }
 }
 
-// `actualText` is the editor buffer, exposed by the Norbiros/oxc build. oxlint offsets exclude a BOM.
+// `actualText` is the editor buffer, exposed by `@esinoxc/oxlint`. oxlint offsets exclude a BOM.
 function readFullText(context: Context): string {
   const { sourceCode } = context
   if ('actualText' in sourceCode && typeof sourceCode.actualText === 'string')
