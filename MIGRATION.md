@@ -20,8 +20,17 @@ pnpm add -D esinoxc oxlint @typescript-eslint/parser
 Keep the ESLint plugin you already have installed: esinoxc runs it. `@typescript-eslint/parser`
 is only needed for `<script lang="ts">` and must be 8.57 or newer.
 
-Linting templates needs oxlint changes that aren't released yet. See
-[#5](https://github.com/Norbiros/esinoxc/issues/5) for how to get them today.
+Linting templates needs `@esinoxc/oxlint`, a patched oxlint build. Replace `oxlint` with it in the
+whole dependency tree:
+
+```yaml
+# pnpm-workspace.yaml
+overrides:
+  oxlint: npm:@esinoxc/oxlint@1.99.0
+```
+
+Keep the version equal to the oxlint version your other tools expect. See the
+[README](README.md#installation) for what works without it.
 
 ## 2. Move the config
 
